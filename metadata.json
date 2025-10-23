@@ -1,0 +1,5 @@
+{
+  "name": "nano生图",
+  "description": "An intuitive web application for generating and editing images using text prompts powered by the Gemini 2.5 Flash Image model. Upload one or more images as context, or start from a blank canvas with just your words.",
+  "requestFramePermissions": []
+}
